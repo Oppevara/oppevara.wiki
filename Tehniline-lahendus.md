@@ -17,13 +17,6 @@ Lisaks eelmainitud TLÜ või HTM serverile majutatud õppematerjalidele (sisukim
 * LTI õppeäpid eri teenusepakkujatelt (nt. Khan Academy, Badgr)
 * matemaatikaäpid nagu Geogebra, Desmos
 
-Drupal on funktsionaalsustelt vähemalt võrdväärne Hankedokumentatsioonis mainitud platvormiga Xerte, ületades viimase võimalusi mitmeti. Drupali eelised Xerte ees on järgmised:
-* platvormi küpsus ja arendajate kogukonna võimekus (9-aasta vanust Xertet arendab vaid 5- liikmeline meeskond Nottinghami ülikoolis, Drupali arendajaid on sadu üle maailma ja arendus on toimunud juba ligi 20 aastat)
-* Drupalile on olemas pidevalt kogukonna poolt värskendatavad õpitehnoloogia lisamoodulid (nt. OAI-PMH, LTI, SCORM), Xerte arendus on oluliselt aeglasem ja nt. LTI ega OAI-PMH liideseid pole lähiajal plaanis luua
-* Drupalil on võimas ja mitmekülgne kujundusmallide süsteem, mis Xertel puudub.
-* Drupalil on juba olemas erinevad ühekordse sisselogimise (Single-Sign-On, SSO)
-* funktsionaalsused, Xerte puhul tuleks need meil endal arendada, tagamaks ühilduvus E- koolikoti ja Hariduspilvega.
-
 Pakkuja poolt loodud DigiÕppeVaramu platvorm majutatakse HTM serveril või mõnel muul Tellija poolt määratud serveril. Kõik loodud sisukimbud, digikogumikud ja neis sisalduvad õppematerjalid märksõnastatakse ning tehakse kättesaadavaks digitaalse õppevara portaalis E-koolikott. Kogu hanke raames loodav digiõppevara avaldatakse Creative Commons 4.0 CC-BY litsentsi alusel, võimaldamaks selle taaskasutust ning edasiarendust erinevate osapoolte poolt.
 
 Tehnilised nõuded, mille järgimise tagab TLÜ hanke raames arendatava tehnilise platvormi puhul:
