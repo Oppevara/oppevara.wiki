@@ -38,4 +38,4 @@ NB! Mõnel moodulil on ka alammooduleid, mis kuuluvad tema koosseisu
 
 Drupal 7 (teemad):
 * Mobile Responsive Theme 7.x-1.0
-    * Omab lokaalseid muudatusi, HTTPS'i kontekstis toimimiseks
+   * Omab lokaalseid muudatusi, HTTPS'i kontekstis toimimiseks
