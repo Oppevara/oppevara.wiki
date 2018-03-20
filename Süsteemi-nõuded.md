@@ -9,7 +9,7 @@
 * date
 * dom
 * filter
-   * gd
+** gd
    * hash
    * json
    * pcre
