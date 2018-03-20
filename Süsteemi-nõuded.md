@@ -8,6 +8,12 @@
  PHP lisamoodulid (kõik on Drupal'i dokumentatsiooni järgi https://www.drupal.org/docs/7/system-requirements/drupal-7-php-requirements#extensions):
 * date
 * dom
+* Item 1
+* Item 2
+* Item 3
+    * Item 3a
+    * Item 3b
+    * Item 3c
 * filter
    - gd
    - hash
