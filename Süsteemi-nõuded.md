@@ -10,8 +10,8 @@
 * dom
 * filter
    - gd
-  - hash
-  - json
+   - hash
+   - json
    * pcre
    * pdo
    * session
