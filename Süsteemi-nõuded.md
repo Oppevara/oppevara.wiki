@@ -1,6 +1,6 @@
-Veebiserver ja andmebaas
+## Veebiserver ja andmebaas
 
-OS - ükskõik mis Linux
+* OS - ükskõik mis Linux
 * Apache httpd - versioon 2.4.x (soovitatav, võib olla ka veidike vanem)
 * PHP - versioon 7.x (7.0.x on hetkel kasutusel)
 * MySQL - 5.7.x (või mõni samaväärne; näiteks: MariaDB; nõutud on utf8mb4 + pikemat sorti indeksite tugi; vanematel versioonidel on need kas puudu või poolikud)
