@@ -1,11 +1,11 @@
 Tehniline platvorm koosneb järgmistest omavahel integreeritud komponentidest:
 
 * Sisuhaldussüsteem Drupal (drupal.org), veebilehtedena loodud õppevara haldamiseks ja liidestamiseks E-koolikotiga
-* Drupali juurde on lisamoodulina installeeritud H5P interkatiivsete ülesannete mallid (h5p.org, vt. näidist htk.tlu.ee/oppevara)
-* Drupali platvormile TLÜ HTK meeskonna poolt juurde arendatud ülesannete/mudelite generaatorid (nt. matemaatikas võrrandite ja funktsioonide, keemias lahuse kanguse, füüsikas liikumise ja jõu, bioloogias raku ehituse kohta), millel on ka õpetaja vaade õpilaste vastuste hindamiseks)
-* Drupalile lisamoodulitena installeeritud ja HTK poolt kohandatud SCORM2004 formaadis sisupakettide ekspordi funktsionaalsus, OAI-PMH liides (metaandmete automaatkorje tagamiseks E-koolikoti poolt), LTI provider teenus ja EstCORE/LRMI metaandmete haldamise moodul
+* Drupali juurde on lisamoodulina installeeritud [H5P](h5p.org) interkatiivsete ülesannete mallid
+* Drupali platvormile TLÜ poolt juurde arendatud ülesannete/mudelite generaatorid (nt. matemaatikas võrrandite ja funktsioonide, keemias lahuse kanguse, füüsikas liikumise ja jõu, bioloogias raku ehituse kohta), millel on ka õpetaja vaade õpilaste vastuste hindamiseks)
+* Drupalile lisamoodulitena installeeritud ja HTK poolt kohandatud [SCORM2014](https://scorm.com/scorm-explained/technical-scorm/scorm-2004-overview-for-developers/) formaadis sisupakettide ekspordi funktsionaalsus, [OAI-PMH](https://www.openarchives.org/pmh/) liides (metaandmete automaatkorje tagamiseks E-koolikoti poolt), [LTI](https://www.imsglobal.org/activity/learning-tools-interoperability) _provider_ teenus ja EstCORE/LRMI metaandmete haldamise moodul
 * Õpianalüütika platvorm LearningLocker (https://learninglocker.net), mis on kohandatud ja liidestatud Drupali ja H5P ülesannetega
-* Õpimärkide platvorm Badgr (badgr.io).
+* Õpimärkide platvorm Badgr ([badgr.io](badgr.io)).
 
 Lisaks pakume TLÜ serverilt eraldiseisvate teenustena E-koolikoti digikogumikesse LTI liidese kaudu integreeritavaid õppevara-lahendusi:
 * Mõistekaardi-serverirakendus CMapTools (http://cmap.ihmc.us, tasuta tarkvara)
