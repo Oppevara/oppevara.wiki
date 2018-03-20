@@ -28,11 +28,11 @@ Drupal 7 (moodulid):
 * Override Node Options 7.x-1.13
 * Simple hierarchical select 7.x-1.7
 * Taxonomy CSV import/export 7.x-5.10
-    * Lokaalsed muudatused PHP 7.x versiooniga toimimiseks
+   * Lokaalsed muudatused PHP 7.x versiooniga toimimiseks
 * Taxonomy menu block 7.x-1.4
 * Views 7.x-3.18
 * Oppevara moodulid
-    * https://github.com/Oppevara)
+   * https://github.com/Oppevara)
 
 NB! Mõnel moodulil on ka alammooduleid, mis kuuluvad tema koosseisu
 
