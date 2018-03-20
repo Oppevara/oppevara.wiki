@@ -6,9 +6,9 @@ OS - ükskõik mis Linux
 * MySQL - 5.7.x (või mõni samaväärne; näiteks: MariaDB; nõutud on utf8mb4 + pikemat sorti indeksite tugi; vanematel versioonidel on need kas puudu või poolikud)
 
  PHP lisamoodulid (kõik on Drupal'i dokumentatsiooni järgi https://www.drupal.org/docs/7/system-requirements/drupal-7-php-requirements#extensions):
-   * date
-   * dom
-   * filter
+* date
+* dom
+* filter
    * gd
    * hash
    * json
