@@ -9,9 +9,9 @@
 * date
 * dom
 * filter
-  - gd
-  - hash
-  - json
+ - gd
+ - hash
+ - json
    * pcre
    * pdo
    * session
